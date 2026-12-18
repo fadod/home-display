@@ -1,26 +1,11 @@
 {
   "weather": {
-    "temp": 26,
+    "temp": 25,
     "code": 3,
     "text": "Berawan",
     "max": 32,
     "min": 25,
     "hourly": [
-      {
-        "time": "03:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
-        "time": "04:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
-        "time": "05:00",
-        "temp": 26,
-        "code": 3
-      },
       {
         "time": "06:00",
         "temp": 26,
@@ -35,6 +20,21 @@
         "time": "08:00",
         "temp": 26,
         "code": 2
+      },
+      {
+        "time": "09:00",
+        "temp": 27,
+        "code": 2
+      },
+      {
+        "time": "10:00",
+        "temp": 29,
+        "code": 2
+      },
+      {
+        "time": "11:00",
+        "temp": 31,
+        "code": 3
       }
     ],
     "daily": [
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "03:17"
+      "time": "06:59"
     },
     {
       "city": "London",
-      "time": "19:17"
+      "time": "22:59"
     },
     {
       "city": "New York",
-      "time": "14:17"
+      "time": "17:59"
     },
     {
       "city": "Tokyo",
-      "time": "04:17"
+      "time": "07:59"
     }
   ],
-  "updated_at": "2026-12-19T03:17:57.798757+08:00",
+  "updated_at": "2026-12-19T06:59:02.611666+08:00",
   "errors": {}
 }
