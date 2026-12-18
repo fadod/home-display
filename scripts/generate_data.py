@@ -101,6 +101,32 @@ def source_prayer():
     ]
 
 
+FUEL_URL = os.environ.get("FUEL_URL", "https://api.data.gov.my/data-catalogue?id=fuelprice")
+
+
+def source_fuel():
+    rows = json.loads(fetch(FUEL_URL))
+    if not isinstance(rows, list) or not rows:
+        raise RuntimeError("fuel response empty or not a list")
+    last = rows[-1]
+
+    def pick(*keys):
+        for k in keys:
+            if k in last and last[k] is not None:
+                return float(last[k])
+        return None
+
+    result = {
+        "date": str(last.get("date", ""))[:10],
+        "ron95": pick("ron95", "RON95"),
+        "ron97": pick("ron97", "RON97"),
+        "diesel": pick("diesel", "diesel_peninsular", "diesel_semenanjung"),
+    }
+    if result["ron95"] is None and result["ron97"] is None:
+        raise RuntimeError("fuel keys not found: " + ",".join(last.keys()))
+    return result
+
+
 def source_news():
     if not NEWS_RSS_URL:
         return None
@@ -141,11 +167,12 @@ def main():
     data = {
         "weather": safe(source_weather, "weather", errors),
         "prayer": safe(source_prayer, "prayer", errors),
+        "fuel": safe(source_fuel, "fuel", errors),
         "news": safe(source_news, "news", errors),
         "world": world_times(),
     }
     # Keep the last good value for any source that failed this run.
-    for key in ("weather", "prayer", "news"):
+    for key in ("weather", "prayer", "fuel", "news"):
         if data[key] is None and previous.get(key) is not None:
             data[key] = previous[key]
 

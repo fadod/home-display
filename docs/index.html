@@ -65,7 +65,7 @@
 
     <div class="card" style="left:324px;top:0;width:312px;height:230px;">
       <h3>Harga Minyak</h3>
-      <div class="row muted">Belum disambung</div>
+      <div id="fuel"><div class="row muted">Belum disambung</div></div>
     </div>
 
     <div class="card" style="left:648px;top:0;width:312px;height:230px;">
@@ -149,6 +149,18 @@ function render(d) {
     }
   }
   document.getElementById('world').innerHTML = w;
+
+  // Fuel prices (weekly, from data.gov.my)
+  var f = '';
+  if (d.fuel) {
+    f += '<div class="row">RON95 <span class="r">RM' + esc(d.fuel.ron95 == null ? '--' : d.fuel.ron95.toFixed(2)) + '</span></div>';
+    f += '<div class="row">RON97 <span class="r">RM' + esc(d.fuel.ron97 == null ? '--' : d.fuel.ron97.toFixed(2)) + '</span></div>';
+    f += '<div class="row">Diesel <span class="r">RM' + esc(d.fuel.diesel == null ? '--' : d.fuel.diesel.toFixed(2)) + '</span></div>';
+    f += '<div class="row muted" style="font-size:13px;margin-top:6px;">Setakat ' + esc(d.fuel.date) + '</div>';
+  } else {
+    f = '<div class="row muted">Data tidak tersedia</div>';
+  }
+  document.getElementById('fuel').innerHTML = f;
 
   // News
   if (d.news && d.news.length) {
