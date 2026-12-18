@@ -1,0 +1,53 @@
+{
+  "weather": {
+    "temp": 26,
+    "text": "Gerimis ringan"
+  },
+  "prayer": [
+    {
+      "name": "Subuh",
+      "time": "05:59"
+    },
+    {
+      "name": "Syuruk",
+      "time": "07:11"
+    },
+    {
+      "name": "Zohor",
+      "time": "13:13"
+    },
+    {
+      "name": "Asar",
+      "time": "16:36"
+    },
+    {
+      "name": "Maghrib",
+      "time": "19:10"
+    },
+    {
+      "name": "Isyak",
+      "time": "20:25"
+    }
+  ],
+  "news": null,
+  "world": [
+    {
+      "city": "Kuala Lumpur",
+      "time": "22:37"
+    },
+    {
+      "city": "London",
+      "time": "14:37"
+    },
+    {
+      "city": "New York",
+      "time": "09:37"
+    },
+    {
+      "city": "Tokyo",
+      "time": "23:37"
+    }
+  ],
+  "updated_at": "2026-12-18T22:37:19.744840+08:00",
+  "errors": {}
+}
