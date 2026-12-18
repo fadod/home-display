@@ -1,12 +1,79 @@
 {
   "weather": {
     "temp": 26,
-    "text": "Gerimis ringan"
+    "code": 3,
+    "text": "Berawan",
+    "max": 32,
+    "min": 25,
+    "hourly": [
+      {
+        "time": "03:00",
+        "temp": 26,
+        "code": 3
+      },
+      {
+        "time": "04:00",
+        "temp": 26,
+        "code": 3
+      },
+      {
+        "time": "05:00",
+        "temp": 26,
+        "code": 3
+      },
+      {
+        "time": "06:00",
+        "temp": 26,
+        "code": 2
+      },
+      {
+        "time": "07:00",
+        "temp": 25,
+        "code": 3
+      },
+      {
+        "time": "08:00",
+        "temp": 26,
+        "code": 2
+      }
+    ],
+    "daily": [
+      {
+        "day": "Ahd",
+        "max": 29,
+        "min": 24,
+        "code": 81
+      },
+      {
+        "day": "Isn",
+        "max": 32,
+        "min": 24,
+        "code": 81
+      },
+      {
+        "day": "Sel",
+        "max": 30,
+        "min": 24,
+        "code": 81
+      },
+      {
+        "day": "Rab",
+        "max": 31,
+        "min": 24,
+        "code": 95
+      },
+      {
+        "day": "Kha",
+        "max": 30,
+        "min": 24,
+        "code": 95
+      }
+    ]
   },
   "prayer": [
     {
       "name": "Subuh",
-      "time": "05:59"
+      "time": "06:00"
     },
     {
       "name": "Syuruk",
@@ -14,40 +81,46 @@
     },
     {
       "name": "Zohor",
-      "time": "13:13"
+      "time": "13:14"
     },
     {
       "name": "Asar",
-      "time": "16:36"
+      "time": "16:37"
     },
     {
       "name": "Maghrib",
-      "time": "19:10"
+      "time": "19:11"
     },
     {
       "name": "Isyak",
-      "time": "20:25"
+      "time": "20:26"
     }
   ],
+  "fuel": {
+    "date": "2026-12-17",
+    "ron95": -0.04999999999999982,
+    "ron97": -0.04999999999999982,
+    "diesel": -0.15000000000000036
+  },
   "news": null,
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "22:37"
+      "time": "03:17"
     },
     {
       "city": "London",
-      "time": "14:37"
+      "time": "19:17"
     },
     {
       "city": "New York",
-      "time": "09:37"
+      "time": "14:17"
     },
     {
       "city": "Tokyo",
-      "time": "23:37"
+      "time": "04:17"
     }
   ],
-  "updated_at": "2026-12-18T22:37:19.744840+08:00",
+  "updated_at": "2026-12-19T03:17:57.798757+08:00",
   "errors": {}
 }
