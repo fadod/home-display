@@ -73,12 +73,54 @@ def parse_jakim_date(text):
         return None
 
 
+MALAY_DAYS = ["Ahd", "Isn", "Sel", "Rab", "Kha", "Jum", "Sab"]
+
+
 def source_weather():
-    url = (f"https://api.open-meteo.com/v1/forecast?latitude={LAT}&longitude={LON}"
-           "&current=temperature_2m,weather_code")
-    d = json.loads(fetch(url))["current"]
-    return {"temp": round(d["temperature_2m"]),
-            "text": WEATHER_CODES.get(d["weather_code"], "Tidak diketahui")}
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s"
+           "&current=temperature_2m,weather_code"
+           "&hourly=temperature_2m,weather_code"
+           "&daily=weather_code,temperature_2m_max,temperature_2m_min"
+           "&timezone=Asia%%2FKuala_Lumpur&forecast_days=6" % (LAT, LON))
+    raw = json.loads(fetch(url))
+    cur = raw["current"]
+    now_key = datetime.now(KL).strftime("%Y-%m-%dT%H:00")
+
+    times = raw["hourly"]["time"]
+    start = 0
+    for i, t in enumerate(times):
+        if t >= now_key:
+            start = i
+            break
+    hourly = []
+    for i in range(start, min(start + 6, len(times))):
+        hourly.append({
+            "time": times[i][11:16],
+            "temp": round(raw["hourly"]["temperature_2m"][i]),
+            "code": raw["hourly"]["weather_code"][i],
+        })
+
+    daily = []
+    d = raw["daily"]
+    today = datetime.now(KL).date()
+    for i in range(1, min(6, len(d["time"]))):   # skip today: shown in hero
+        day = date.fromisoformat(d["time"][i])
+        daily.append({
+            "day": MALAY_DAYS[(day.weekday() + 1) % 7],
+            "max": round(d["temperature_2m_max"][i]),
+            "min": round(d["temperature_2m_min"][i]),
+            "code": d["weather_code"][i],
+        })
+
+    return {
+        "temp": round(cur["temperature_2m"]),
+        "code": cur["weather_code"],
+        "text": WEATHER_CODES.get(cur["weather_code"], "Tidak diketahui"),
+        "max": round(d["temperature_2m_max"][0]),
+        "min": round(d["temperature_2m_min"][0]),
+        "hourly": hourly,
+        "daily": daily,
+    }
 
 
 def source_prayer():

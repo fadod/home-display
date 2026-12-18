@@ -15,73 +15,93 @@
     -webkit-font-smoothing: antialiased;
     color: #fff;
     background:
-      radial-gradient(circle at 15% 20%, #3a6ea5 0%, rgba(58,110,165,0) 45%),
-      radial-gradient(circle at 85% 85%, #7a4bb0 0%, rgba(122,75,176,0) 50%),
-      linear-gradient(160deg, #1c1c2e 0%, #0b0b14 100%);
-    padding: 22px 24px;
+      radial-gradient(circle at 12% 18%, #3d7bc4 0%, rgba(61,123,196,0) 42%),
+      radial-gradient(circle at 88% 88%, #8a4fc4 0%, rgba(138,79,196,0) 48%),
+      linear-gradient(160deg, #1d1d31 0%, #0a0a13 100%);
     position: relative;
   }
-  .top { height: 120px; padding: 0 8px; position: relative; }
-  .clock { position: absolute; left: 8px; top: 0; font-size: 96px; font-weight: 300; letter-spacing: -3px; line-height: 1; }
-  .right { position: absolute; right: 8px; top: 8px; text-align: right; }
-  .date { font-size: 26px; font-weight: 500; color: rgba(255,255,255,0.7); line-height: 1.3; }
-  .weather { font-size: 24px; margin-top: 4px; color: #ffd60a; }
-  .grid { margin-top: 12px; position: relative; }
+  .abs { position: absolute; }
+  .clock { left: 30px; top: 18px; font-size: 120px; font-weight: 300; letter-spacing: -4px; line-height: 1; }
+  .date { left: 34px; top: 150px; font-size: 24px; font-weight: 500; color: rgba(255,255,255,0.7); }
+
   .card {
     position: absolute; overflow: hidden;
-    background: rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.13);
     border: 1px solid rgba(255,255,255,0.14);
-    border-radius: 24px; padding: 14px 18px;
+    border-radius: 26px; padding: 16px 20px;
   }
   .card h3 {
     font-size: 13px; font-weight: 600; text-transform: uppercase;
-    letter-spacing: 0.6px; color: rgba(255,255,255,0.6); margin-bottom: 8px;
+    letter-spacing: 0.6px; color: rgba(255,255,255,0.6); margin-bottom: 10px;
   }
-  .row { font-size: 20px; line-height: 1.5; }
-  .row span.r { float: right; }
+  .row { font-size: 20px; line-height: 1.55; }
+  .row .r { float: right; }
   .muted { color: rgba(255,255,255,0.6); }
   .next { color: #ffd60a; font-weight: 600; }
-  .green { color: #30d158; font-weight: 600; }
-  .news div { font-size: 18px; line-height: 1.4; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+
+  /* Hero weather */
+  .hero-temp { font-size: 128px; font-weight: 200; letter-spacing: -5px; line-height: 1; position: absolute; left: 22px; top: 6px; }
+  .hero-desc { font-size: 26px; font-weight: 500; position: absolute; left: 26px; top: 150px; }
+  .hero-hl { font-size: 18px; color: rgba(255,255,255,0.7); position: absolute; left: 26px; top: 190px; }
+  .hero-icon { position: absolute; right: 26px; top: 18px; width: 150px; height: 150px; }
+  .hours { position: absolute; left: 20px; right: 20px; bottom: 16px; }
+  .hour { display: inline-block; width: 16.6%; text-align: center; font-size: 17px; vertical-align: top; }
+  .hour .t { color: rgba(255,255,255,0.65); font-size: 15px; }
+  .hour .ic { width: 34px; height: 34px; margin: 6px auto 4px auto; }
+  .hour .v { font-size: 20px; font-weight: 500; }
+
+  /* 5-day */
+  .day { display: inline-block; width: 19.8%; text-align: center; font-size: 17px; vertical-align: top; }
+  .day .n { color: rgba(255,255,255,0.8); font-weight: 600; margin-bottom: 4px; }
+  .day .ic { width: 36px; height: 36px; margin: 4px auto; }
+  .day .mm { font-size: 17px; }
+  .day .lo { color: rgba(255,255,255,0.5); }
+
+  .news div { font-size: 18px; line-height: 1.4; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
   .news div:last-child { border-bottom: 0; }
-  .status { position: absolute; bottom: 6px; right: 16px; font-size: 11px; color: rgba(255,255,255,0.4); }
+  .status { position: absolute; bottom: 6px; right: 18px; font-size: 11px; color: rgba(255,255,255,0.4); }
 </style>
 </head>
 <body>
 
-  <div class="top">
-    <div class="clock" id="clock">--:--</div>
-    <div class="right">
-      <div class="date" id="date">--</div>
-      <div class="weather" id="weather">--</div>
-    </div>
+  <div class="abs clock" id="clock">--:--</div>
+  <div class="abs date" id="date">--</div>
+
+  <!-- Hero weather -->
+  <div class="card" style="left:430px;top:20px;width:570px;height:300px;">
+    <div class="hero-temp" id="hero-temp">--</div>
+    <div class="hero-icon" id="hero-icon"></div>
+    <div class="hero-desc" id="hero-desc">--</div>
+    <div class="hero-hl" id="hero-hl"></div>
+    <div class="hours" id="hours"></div>
   </div>
 
-  <div class="grid">
-    <div class="card" style="left:0;top:0;width:312px;height:230px;">
-      <h3>Waktu Solat</h3>
-      <div id="prayer"></div>
-    </div>
+  <!-- Prayer -->
+  <div class="card" style="left:30px;top:200px;width:370px;height:290px;">
+    <h3>Waktu Solat</h3>
+    <div id="prayer"></div>
+  </div>
 
-    <div class="card" style="left:324px;top:0;width:312px;height:230px;">
-      <h3>Harga Minyak</h3>
-      <div id="fuel"><div class="row muted">Belum disambung</div></div>
-    </div>
+  <!-- 5-day forecast -->
+  <div class="card" style="left:420px;top:340px;width:580px;height:150px;">
+    <h3>Ramalan 5 Hari</h3>
+    <div id="daily"></div>
+  </div>
 
-    <div class="card" style="left:648px;top:0;width:312px;height:230px;">
-      <h3>Cuaca</h3>
-      <div id="weather-card"></div>
-    </div>
+  <!-- Bottom row -->
+  <div class="card" style="left:30px;top:510px;width:300px;height:230px;">
+    <h3>Dunia</h3>
+    <div id="world"></div>
+  </div>
 
-    <div class="card" style="left:0;top:242px;width:312px;height:190px;">
-      <h3>Dunia</h3>
-      <div id="world"></div>
-    </div>
+  <div class="card" style="left:350px;top:510px;width:300px;height:230px;">
+    <h3>Harga Minyak</h3>
+    <div id="fuel"><div class="row muted">Belum disambung</div></div>
+  </div>
 
-    <div class="card" style="left:324px;top:242px;width:636px;height:190px;">
-      <h3>Berita Terkini &middot; Sinar Harian</h3>
-      <div class="news" id="news"><div class="muted">Belum disambung</div></div>
-    </div>
+  <div class="card" style="left:670px;top:510px;width:330px;height:230px;">
+    <h3>Berita Terkini &middot; Sinar Harian</h3>
+    <div class="news" id="news"><div class="muted">Belum disambung</div></div>
   </div>
 
   <div class="status" id="status">Memuat...</div>
@@ -92,13 +112,14 @@ var KL_OFFSET_MS = 8 * 60 * 60 * 1000;   // Malaysia is UTC+8, no DST
 var DATA_URL = 'data.json';
 
 function pad(n) { return n < 10 ? '0' + n : '' + n; }
-
 function esc(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
+function klNow() { return new Date(new Date().getTime() + KL_OFFSET_MS); }
+function nowHM() { var d = klNow(); return pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()); }
 
 function tickClock() {
-  var d = new Date(new Date().getTime() + KL_OFFSET_MS);
+  var d = klNow();
   document.getElementById('clock').innerHTML = pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes());
   var days = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
   var months = ['Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun', 'Julai', 'Ogos', 'September', 'Oktober', 'November', 'Disember'];
@@ -106,49 +127,107 @@ function tickClock() {
     days[d.getUTCDay()] + ', ' + d.getUTCDate() + ' ' + months[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
 }
 
-function nowHM() {
-  var d = new Date(new Date().getTime() + KL_OFFSET_MS);
-  return pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes());
+/* Weather icons: simple SVG, drawn for iOS 9 (no emoji, no icon fonts).
+   kind: sun | partly | cloud | fog | rain | storm | snow */
+function weatherKind(code) {
+  if (code === 0 || code === 1) return 'sun';
+  if (code === 2) return 'partly';
+  if (code === 3) return 'cloud';
+  if (code === 45 || code === 48) return 'fog';
+  if (code >= 51 && code <= 67) return 'rain';
+  if (code >= 80 && code <= 82) return 'rain';
+  if (code >= 71 && code <= 77) return 'snow';
+  if (code >= 95) return 'storm';
+  return 'cloud';
+}
+
+function cloudPath(x, y, s) {
+  // cloud shape made of circles + a rounded base, scaled by s
+  return '<g fill="#e9eef5">' +
+    '<circle cx="' + (x + 10 * s) + '" cy="' + (y + 14 * s) + '" r="' + (9 * s) + '"/>' +
+    '<circle cx="' + (x + 22 * s) + '" cy="' + (y + 8 * s) + '" r="' + (12 * s) + '"/>' +
+    '<circle cx="' + (x + 36 * s) + '" cy="' + (y + 14 * s) + '" r="' + (9 * s) + '"/>' +
+    '<rect x="' + (x + 10 * s) + '" y="' + (y + 14 * s) + '" width="' + (26 * s) + '" height="' + (9 * s) + '" rx="' + (4.5 * s) + '"/>' +
+    '</g>';
+}
+
+function iconSvg(code) {
+  var k = weatherKind(code);
+  var sun = '<circle cx="34" cy="32" r="13" fill="#ffd60a"/>' +
+            '<g stroke="#ffd60a" stroke-width="3" stroke-linecap="round">' +
+            '<line x1="34" y1="8" x2="34" y2="13"/><line x1="34" y1="51" x2="34" y2="56"/>' +
+            '<line x1="10" y1="32" x2="15" y2="32"/><line x1="53" y1="32" x2="58" y2="32"/>' +
+            '<line x1="17" y1="15" x2="20.5" y2="18.5"/><line x1="47.5" y1="45.5" x2="51" y2="49"/>' +
+            '<line x1="17" y1="49" x2="20.5" y2="45.5"/><line x1="47.5" y1="18.5" x2="51" y2="15"/></g>';
+  var body = '';
+  if (k === 'sun') body = sun;
+  else if (k === 'partly') body = sun.replace('cx="34" cy="32"', 'cx="26" cy="24"') + cloudPath(12, 18, 0.9);
+  else if (k === 'cloud') body = cloudPath(8, 14, 1.1);
+  else if (k === 'fog') body = cloudPath(8, 6, 1) +
+            '<g stroke="rgba(233,238,245,0.8)" stroke-width="3" stroke-linecap="round"><line x1="10" y1="50" x2="54" y2="50"/><line x1="16" y1="58" x2="48" y2="58"/></g>';
+  else if (k === 'rain') body = cloudPath(8, 2, 1) +
+            '<g stroke="#6cc4ff" stroke-width="3" stroke-linecap="round"><line x1="22" y1="50" x2="18" y2="60"/><line x1="34" y1="50" x2="30" y2="60"/><line x1="46" y1="50" x2="42" y2="60"/></g>';
+  else if (k === 'storm') body = cloudPath(8, 2, 1) +
+            '<polygon points="36,44 27,58 34,58 30,68 44,52 36,52 40,44" fill="#ffd60a"/>';
+  else if (k === 'snow') body = cloudPath(8, 2, 1) +
+            '<g fill="#dff1ff"><circle cx="20" cy="56" r="3"/><circle cx="34" cy="60" r="3"/><circle cx="48" cy="56" r="3"/></g>';
+  return '<svg viewBox="0 0 68 68" xmlns="http://www.w3.org/2000/svg">' + body + '</svg>';
 }
 
 function render(d) {
-  // Weather
-  if (d.weather) {
-    var t = d.weather.temp + '\u00B0C \u00B7 ' + d.weather.text;
-    document.getElementById('weather').innerHTML = esc(t);
-    document.getElementById('weather-card').innerHTML =
-      '<div class="row">' + esc(d.weather.temp) + '\u00B0C</div><div class="row muted">' + esc(d.weather.text) + '</div>';
+  var w = d.weather;
+  if (w) {
+    document.getElementById('hero-temp').innerHTML = esc(w.temp) + '&deg;';
+    document.getElementById('hero-icon').innerHTML = iconSvg(w.code);
+    document.getElementById('hero-desc').innerHTML = esc(w.text);
+    document.getElementById('hero-hl').innerHTML =
+      'Tinggi ' + esc(w.max) + '&deg; &nbsp;&middot;&nbsp; Rendah ' + esc(w.min) + '&deg;';
+
+    var h = '';
+    if (w.hourly) {
+      for (var i = 0; i < w.hourly.length; i++) {
+        var hr = w.hourly[i];
+        h += '<div class="hour"><div class="t">' + esc(hr.time) + '</div>' +
+             '<div class="ic">' + iconSvg(hr.code) + '</div>' +
+             '<div class="v">' + esc(hr.temp) + '&deg;</div></div>';
+      }
+    }
+    document.getElementById('hours').innerHTML = h;
+
+    var dl = '';
+    if (w.daily) {
+      for (var j = 0; j < w.daily.length; j++) {
+        var dy = w.daily[j];
+        dl += '<div class="day"><div class="n">' + esc(dy.day) + '</div>' +
+              '<div class="ic">' + iconSvg(dy.code) + '</div>' +
+              '<div class="mm">' + esc(dy.max) + '&deg; <span class="lo">' + esc(dy.min) + '&deg;</span></div></div>';
+      }
+    }
+    document.getElementById('daily').innerHTML = dl;
   } else {
-    document.getElementById('weather').innerHTML = '--';
-    document.getElementById('weather-card').innerHTML = '<div class="row muted">Data tidak tersedia</div>';
+    document.getElementById('hero-temp').innerHTML = '--';
+    document.getElementById('hero-desc').innerHTML = 'Data tidak tersedia';
+    document.getElementById('hero-hl').innerHTML = '';
+    document.getElementById('hours').innerHTML = '';
+    document.getElementById('daily').innerHTML = '<div class="row muted">Data tidak tersedia</div>';
   }
 
-  // Prayer times: highlight the next one after current KL time
+  // Prayer: highlight the next one after the current KL time
   var p = '';
   if (d.prayer && d.prayer.length) {
-    var now = nowHM(), nextIdx = -1, i;
-    for (i = 0; i < d.prayer.length; i++) {
-      if (d.prayer[i].time > now) { nextIdx = i; break; }
+    var now = nowHM(), nextIdx = -1, i2;
+    for (i2 = 0; i2 < d.prayer.length; i2++) {
+      if (d.prayer[i2].time > now) { nextIdx = i2; break; }
     }
-    for (i = 0; i < d.prayer.length; i++) {
-      var cls = (i === nextIdx) ? 'row next' : 'row';
-      p += '<div class="' + cls + '">' + esc(d.prayer[i].name) +
-           ' <span class="r">' + esc(d.prayer[i].time) + '</span></div>';
+    for (i2 = 0; i2 < d.prayer.length; i2++) {
+      var cls = (i2 === nextIdx) ? 'row next' : 'row';
+      p += '<div class="' + cls + '">' + esc(d.prayer[i2].name) +
+           ' <span class="r">' + esc(d.prayer[i2].time) + '</span></div>';
     }
   } else {
     p = '<div class="row muted">Data tidak tersedia</div>';
   }
   document.getElementById('prayer').innerHTML = p;
-
-  // World clocks (computed by the script, DST-aware)
-  var w = '';
-  if (d.world) {
-    for (var k = 0; k < d.world.length; k++) {
-      w += '<div class="row">' + esc(d.world[k].city) +
-           ' <span class="r muted">' + esc(d.world[k].time) + '</span></div>';
-    }
-  }
-  document.getElementById('world').innerHTML = w;
 
   // Fuel prices (weekly, from data.gov.my)
   var f = '';
@@ -161,6 +240,16 @@ function render(d) {
     f = '<div class="row muted">Data tidak tersedia</div>';
   }
   document.getElementById('fuel').innerHTML = f;
+
+  // World clocks
+  var wd = '';
+  if (d.world) {
+    for (var k = 0; k < d.world.length; k++) {
+      wd += '<div class="row">' + esc(d.world[k].city) +
+            ' <span class="r muted">' + esc(d.world[k].time) + '</span></div>';
+    }
+  }
+  document.getElementById('world').innerHTML = wd;
 
   // News
   if (d.news && d.news.length) {
