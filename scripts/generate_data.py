@@ -1,0 +1,165 @@
+"""
+Collects dashboard data and writes docs/data.json.
+
+Runs on a schedule in GitHub Actions (no home server needed).
+Standard library only; GitHub runners include the timezone database.
+"""
+import json
+import os
+import socket
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, date, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+OUT = Path(__file__).resolve().parent.parent / "docs" / "data.json"
+
+LAT = float(os.environ.get("WEATHER_LAT", "3.1282952"))     # Kuala Langat area
+LON = float(os.environ.get("WEATHER_LON", "101.68548"))
+JAKIM_ZONE = os.environ.get("JAKIM_ZONE", "SGR03")
+NEWS_RSS_URL = os.environ.get("NEWS_RSS_URL", "")           # optional, set when verified
+TIMEOUT = 30
+
+KL = timezone(timedelta(hours=8))
+WORLD_ZONES = [
+    ("Kuala Lumpur", "Asia/Kuala_Lumpur"),
+    ("London", "Europe/London"),
+    ("New York", "America/New_York"),
+    ("Tokyo", "Asia/Tokyo"),
+]
+
+WEATHER_CODES = {
+    0: "Cerah", 1: "Kebanyakannya cerah", 2: "Separa berawan", 3: "Berawan",
+    45: "Berkabus", 48: "Berkabus", 51: "Gerimis ringan", 53: "Gerimis", 55: "Gerimis lebat",
+    61: "Hujan ringan", 63: "Hujan", 65: "Hujan lebat", 80: "Hujan rintik", 81: "Hujan rintik",
+    82: "Hujan lebat", 95: "Ribut petir", 96: "Ribut petir", 99: "Ribut petir",
+}
+
+MALAY_MONTHS = {
+    "jan": 1, "feb": 2, "mac": 3, "apr": 4, "mei": 5, "jun": 6,
+    "jul": 7, "ogos": 8, "ogo": 8, "sep": 9, "okt": 10, "nov": 11, "dis": 12,
+}
+
+
+def _ipv4_first(host, port, family=0, type=0, proto=0, flags=0):
+    res = _orig_getaddrinfo(host, port, family, type, proto, flags)
+    return [r for r in res if r[0] == socket.AF_INET] or res
+
+
+_orig_getaddrinfo = socket.getaddrinfo
+
+
+def fetch(url, retries=2):
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, headers={"User-Agent": "home-display/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                return r.read()
+        except OSError:
+            if attempt >= retries:
+                raise
+            time.sleep(3)
+
+
+def parse_jakim_date(text):
+    try:
+        d, m, y = text.strip().split("-")
+        month = MALAY_MONTHS.get(m.lower()) or int(m)
+        return date(int(y), month, int(d))
+    except (ValueError, AttributeError):
+        return None
+
+
+def source_weather():
+    url = (f"https://api.open-meteo.com/v1/forecast?latitude={LAT}&longitude={LON}"
+           "&current=temperature_2m,weather_code")
+    d = json.loads(fetch(url))["current"]
+    return {"temp": round(d["temperature_2m"]),
+            "text": WEATHER_CODES.get(d["weather_code"], "Tidak diketahui")}
+
+
+def source_prayer():
+    url = (f"https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat"
+           f"&period=week&zone={JAKIM_ZONE}")
+    data = json.loads(fetch(url))
+    today = datetime.now(KL).date()
+    row = next((r for r in data.get("prayerTime", [])
+                if parse_jakim_date(r.get("date", "")) == today), None)
+    if row is None:
+        raise RuntimeError("no prayer row for today")
+    hhmm = lambda v: str(v)[:5]
+    return [
+        {"name": "Subuh", "time": hhmm(row["fajr"])},
+        {"name": "Syuruk", "time": hhmm(row["syuruk"])},
+        {"name": "Zohor", "time": hhmm(row["dhuhr"])},
+        {"name": "Asar", "time": hhmm(row["asr"])},
+        {"name": "Maghrib", "time": hhmm(row["maghrib"])},
+        {"name": "Isyak", "time": hhmm(row["isha"])},
+    ]
+
+
+def source_news():
+    if not NEWS_RSS_URL:
+        return None
+    root = ET.fromstring(fetch(NEWS_RSS_URL))
+    items = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        if title:
+            items.append({"title": title})
+        if len(items) == 3:
+            break
+    return items
+
+
+def world_times():
+    now = datetime.now(timezone.utc)
+    return [{"city": c, "time": now.astimezone(ZoneInfo(z)).strftime("%H:%M")}
+            for c, z in WORLD_ZONES]
+
+
+def safe(fn, name, errors):
+    try:
+        return fn()
+    except Exception as exc:
+        errors[name] = str(exc)[:200]
+        return None
+
+
+def main():
+    errors = {}
+    previous = {}
+    if OUT.exists():
+        try:
+            previous = json.loads(OUT.read_text(encoding="utf-8"))
+        except ValueError:
+            previous = {}
+
+    data = {
+        "weather": safe(source_weather, "weather", errors),
+        "prayer": safe(source_prayer, "prayer", errors),
+        "news": safe(source_news, "news", errors),
+        "world": world_times(),
+    }
+    # Keep the last good value for any source that failed this run.
+    for key in ("weather", "prayer", "news"):
+        if data[key] is None and previous.get(key) is not None:
+            data[key] = previous[key]
+
+    now = datetime.now(KL)
+    data["updated_at"] = now.isoformat()
+    data["errors"] = errors
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({"errors": errors, "weather": data["weather"] is not None,
+                      "prayer": data["prayer"] is not None}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    socket.getaddrinfo = _ipv4_first
+    sys.exit(main())
