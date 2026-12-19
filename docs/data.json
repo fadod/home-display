@@ -1,39 +1,39 @@
 {
   "weather": {
-    "temp": 29,
-    "code": 2,
-    "text": "Separa berawan",
-    "max": 32,
-    "min": 25,
+    "temp": 27,
+    "code": 55,
+    "text": "Gerimis lebat",
+    "max": 31,
+    "min": 26,
     "hourly": [
       {
-        "time": "09:00",
+        "time": "15:00",
         "temp": 27,
-        "code": 2
+        "code": 81
       },
       {
-        "time": "10:00",
-        "temp": 29,
-        "code": 2
-      },
-      {
-        "time": "11:00",
-        "temp": 31,
-        "code": 3
-      },
-      {
-        "time": "12:00",
-        "temp": 32,
-        "code": 3
-      },
-      {
-        "time": "13:00",
-        "temp": 30,
+        "time": "16:00",
+        "temp": 27,
         "code": 55
       },
       {
-        "time": "14:00",
-        "temp": 28,
+        "time": "17:00",
+        "temp": 27,
+        "code": 55
+      },
+      {
+        "time": "18:00",
+        "temp": 27,
+        "code": 53
+      },
+      {
+        "time": "19:00",
+        "temp": 26,
+        "code": 80
+      },
+      {
+        "time": "20:00",
+        "temp": 26,
         "code": 80
       }
     ],
@@ -54,19 +54,19 @@
         "day": "Sel",
         "max": 30,
         "min": 24,
-        "code": 81
+        "code": 95
       },
       {
         "day": "Rab",
-        "max": 31,
+        "max": 29,
         "min": 24,
-        "code": 95
+        "code": 80
       },
       {
         "day": "Kha",
         "max": 30,
         "min": 24,
-        "code": 95
+        "code": 80
       }
     ]
   },
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "09:58"
+      "time": "15:43"
     },
     {
       "city": "London",
-      "time": "01:58"
+      "time": "07:43"
     },
     {
       "city": "New York",
-      "time": "20:58"
+      "time": "02:43"
     },
     {
       "city": "Tokyo",
-      "time": "10:58"
+      "time": "16:43"
     }
   ],
-  "updated_at": "2026-12-19T09:58:44.445037+08:00",
+  "updated_at": "2026-12-19T15:43:50.737786+08:00",
   "errors": {}
 }
