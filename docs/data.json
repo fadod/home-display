@@ -3,70 +3,70 @@
     "temp": 26,
     "code": 51,
     "text": "Gerimis ringan",
-    "max": 31,
-    "min": 26,
+    "max": 29,
+    "min": 24,
     "hourly": [
       {
-        "time": "21:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "22:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "23:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "00:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
         "time": "01:00",
-        "temp": 25,
+        "temp": 26,
         "code": 51
       },
       {
         "time": "02:00",
-        "temp": 25,
+        "temp": 26,
+        "code": 51
+      },
+      {
+        "time": "03:00",
+        "temp": 26,
         "code": 3
+      },
+      {
+        "time": "04:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "05:00",
+        "temp": 25,
+        "code": 53
+      },
+      {
+        "time": "06:00",
+        "temp": 25,
+        "code": 51
       }
     ],
     "daily": [
       {
-        "day": "Ahd",
-        "max": 29,
-        "min": 24,
-        "code": 81
-      },
-      {
         "day": "Isn",
-        "max": 32,
+        "max": 31,
         "min": 24,
-        "code": 81
+        "code": 53
       },
       {
         "day": "Sel",
         "max": 30,
         "min": 24,
-        "code": 95
+        "code": 81
       },
       {
         "day": "Rab",
-        "max": 29,
+        "max": 31,
         "min": 24,
-        "code": 80
+        "code": 95
       },
       {
         "day": "Kha",
         "max": 30,
         "min": 24,
-        "code": 80
+        "code": 81
+      },
+      {
+        "day": "Jum",
+        "max": 31,
+        "min": 23,
+        "code": 53
       }
     ]
   },
@@ -77,7 +77,7 @@
     },
     {
       "name": "Syuruk",
-      "time": "07:11"
+      "time": "07:12"
     },
     {
       "name": "Zohor",
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "21:38"
+      "time": "01:56"
     },
     {
       "city": "London",
-      "time": "13:38"
+      "time": "17:56"
     },
     {
       "city": "New York",
-      "time": "08:38"
+      "time": "12:56"
     },
     {
       "city": "Tokyo",
-      "time": "22:38"
+      "time": "02:56"
     }
   ],
-  "updated_at": "2026-12-19T21:38:16.301684+08:00",
+  "updated_at": "2026-12-20T01:56:04.451313+08:00",
   "errors": {}
 }
