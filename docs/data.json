@@ -1,40 +1,40 @@
 {
   "weather": {
     "temp": 26,
-    "code": 51,
-    "text": "Gerimis ringan",
+    "code": 3,
+    "text": "Berawan",
     "max": 29,
-    "min": 24,
+    "min": 25,
     "hourly": [
       {
-        "time": "01:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "02:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "03:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
         "time": "04:00",
-        "temp": 25,
+        "temp": 26,
         "code": 51
       },
       {
         "time": "05:00",
-        "temp": 25,
-        "code": 53
+        "temp": 26,
+        "code": 3
       },
       {
         "time": "06:00",
+        "temp": 26,
+        "code": 3
+      },
+      {
+        "time": "07:00",
         "temp": 25,
-        "code": 51
+        "code": 3
+      },
+      {
+        "time": "08:00",
+        "temp": 25,
+        "code": 3
+      },
+      {
+        "time": "09:00",
+        "temp": 26,
+        "code": 3
       }
     ],
     "daily": [
@@ -52,21 +52,21 @@
       },
       {
         "day": "Rab",
-        "max": 31,
-        "min": 24,
-        "code": 95
-      },
-      {
-        "day": "Kha",
-        "max": 30,
+        "max": 29,
         "min": 24,
         "code": 81
       },
       {
-        "day": "Jum",
+        "day": "Kha",
         "max": 31,
         "min": 23,
-        "code": 53
+        "code": 55
+      },
+      {
+        "day": "Jum",
+        "max": 32,
+        "min": 23,
+        "code": 51
       }
     ]
   },
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "01:56"
+      "time": "04:59"
     },
     {
       "city": "London",
-      "time": "17:56"
+      "time": "20:59"
     },
     {
       "city": "New York",
-      "time": "12:56"
+      "time": "15:59"
     },
     {
       "city": "Tokyo",
-      "time": "02:56"
+      "time": "05:59"
     }
   ],
-  "updated_at": "2026-12-20T01:56:04.451313+08:00",
+  "updated_at": "2026-12-20T04:59:09.607006+08:00",
   "errors": {}
 }
