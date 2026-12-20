@@ -1,49 +1,43 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 3,
-    "text": "Berawan",
-    "max": 30,
-    "min": 25,
+    "temp": 25,
+    "code": 53,
+    "text": "Gerimis",
+    "max": 32,
+    "min": 24,
     "hourly": [
       {
-        "time": "23:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
-        "time": "00:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
-        "time": "01:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
-        "time": "02:00",
-        "temp": 25,
-        "code": 2
-      },
-      {
         "time": "03:00",
-        "temp": 25,
-        "code": 1
+        "temp": 26,
+        "code": 51
       },
       {
         "time": "04:00",
         "temp": 25,
-        "code": 0
+        "code": 53
+      },
+      {
+        "time": "05:00",
+        "temp": 25,
+        "code": 3
+      },
+      {
+        "time": "06:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "07:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "08:00",
+        "temp": 25,
+        "code": 51
       }
     ],
     "daily": [
-      {
-        "day": "Isn",
-        "max": 32,
-        "min": 24,
-        "code": 80
-      },
       {
         "day": "Sel",
         "max": 30,
@@ -54,18 +48,24 @@
         "day": "Rab",
         "max": 31,
         "min": 24,
-        "code": 81
+        "code": 95
       },
       {
         "day": "Kha",
-        "max": 30,
+        "max": 31,
         "min": 24,
         "code": 81
       },
       {
         "day": "Jum",
-        "max": 31,
+        "max": 30,
         "min": 23,
+        "code": 81
+      },
+      {
+        "day": "Sab",
+        "max": 30,
+        "min": 24,
         "code": 80
       }
     ]
@@ -73,7 +73,7 @@
   "prayer": [
     {
       "name": "Subuh",
-      "time": "06:00"
+      "time": "06:01"
     },
     {
       "name": "Syuruk",
@@ -85,15 +85,15 @@
     },
     {
       "name": "Asar",
-      "time": "16:37"
+      "time": "16:38"
     },
     {
       "name": "Maghrib",
-      "time": "19:11"
+      "time": "19:12"
     },
     {
       "name": "Isyak",
-      "time": "20:26"
+      "time": "20:27"
     }
   ],
   "fuel": {
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "23:37"
+      "time": "03:36"
     },
     {
       "city": "London",
-      "time": "15:37"
+      "time": "19:36"
     },
     {
       "city": "New York",
-      "time": "10:37"
+      "time": "14:36"
     },
     {
       "city": "Tokyo",
-      "time": "00:37"
+      "time": "04:36"
     }
   ],
-  "updated_at": "2026-12-20T23:37:07.019002+08:00",
+  "updated_at": "2026-12-21T03:36:32.797853+08:00",
   "errors": {}
 }
