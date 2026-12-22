@@ -1,40 +1,40 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 3,
-    "text": "Berawan",
-    "max": 31,
+    "temp": 29,
+    "code": 81,
+    "text": "Hujan rintik",
+    "max": 30,
     "min": 24,
     "hourly": [
       {
-        "time": "08:00",
-        "temp": 25,
-        "code": 1
+        "time": "15:00",
+        "temp": 29,
+        "code": 53
       },
       {
-        "time": "09:00",
+        "time": "16:00",
+        "temp": 28,
+        "code": 81
+      },
+      {
+        "time": "17:00",
+        "temp": 27,
+        "code": 80
+      },
+      {
+        "time": "18:00",
+        "temp": 26,
+        "code": 55
+      },
+      {
+        "time": "19:00",
+        "temp": 26,
+        "code": 55
+      },
+      {
+        "time": "20:00",
         "temp": 26,
         "code": 3
-      },
-      {
-        "time": "10:00",
-        "temp": 28,
-        "code": 1
-      },
-      {
-        "time": "11:00",
-        "temp": 29,
-        "code": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 30,
-        "code": 51
-      },
-      {
-        "time": "13:00",
-        "temp": 31,
-        "code": 51
       }
     ],
     "daily": [
@@ -46,27 +46,27 @@
       },
       {
         "day": "Kha",
-        "max": 32,
+        "max": 31,
         "min": 24,
-        "code": 81
+        "code": 80
       },
       {
         "day": "Jum",
         "max": 30,
         "min": 24,
-        "code": 80
+        "code": 81
       },
       {
         "day": "Sab",
         "max": 30,
         "min": 24,
-        "code": 55
+        "code": 80
       },
       {
         "day": "Ahd",
         "max": 31,
         "min": 24,
-        "code": 51
+        "code": 80
       }
     ]
   },
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "08:47"
+      "time": "15:20"
     },
     {
       "city": "London",
-      "time": "00:47"
+      "time": "07:20"
     },
     {
       "city": "New York",
-      "time": "19:47"
+      "time": "02:20"
     },
     {
       "city": "Tokyo",
-      "time": "09:47"
+      "time": "16:20"
     }
   ],
-  "updated_at": "2026-12-22T08:47:33.063186+08:00",
+  "updated_at": "2026-12-22T15:20:47.327332+08:00",
   "errors": {}
 }
