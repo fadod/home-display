@@ -1,40 +1,40 @@
 {
   "weather": {
-    "temp": 24,
-    "code": 81,
-    "text": "Hujan rintik",
+    "temp": 26,
+    "code": 51,
+    "text": "Gerimis ringan",
     "max": 27,
     "min": 24,
     "hourly": [
       {
-        "time": "09:00",
-        "temp": 24,
-        "code": 81
+        "time": "15:00",
+        "temp": 26,
+        "code": 80
       },
       {
-        "time": "10:00",
-        "temp": 25,
-        "code": 81
+        "time": "16:00",
+        "temp": 26,
+        "code": 51
       },
       {
-        "time": "11:00",
-        "temp": 25,
-        "code": 82
+        "time": "17:00",
+        "temp": 27,
+        "code": 51
       },
       {
-        "time": "12:00",
-        "temp": 25,
-        "code": 81
+        "time": "18:00",
+        "temp": 26,
+        "code": 53
       },
       {
-        "time": "13:00",
-        "temp": 25,
-        "code": 81
+        "time": "19:00",
+        "temp": 26,
+        "code": 51
       },
       {
-        "time": "14:00",
-        "temp": 25,
-        "code": 81
+        "time": "20:00",
+        "temp": 26,
+        "code": 3
       }
     ],
     "daily": [
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "09:05"
+      "time": "15:16"
     },
     {
       "city": "London",
-      "time": "01:05"
+      "time": "07:16"
     },
     {
       "city": "New York",
-      "time": "20:05"
+      "time": "02:16"
     },
     {
       "city": "Tokyo",
-      "time": "10:05"
+      "time": "16:16"
     }
   ],
-  "updated_at": "2026-12-23T09:05:28.483948+08:00",
+  "updated_at": "2026-12-23T15:16:22.600957+08:00",
   "errors": {}
 }
