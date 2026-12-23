@@ -3,52 +3,52 @@
     "temp": 24,
     "code": 81,
     "text": "Hujan rintik",
-    "max": 31,
+    "max": 27,
     "min": 24,
     "hourly": [
       {
-        "time": "04:00",
-        "temp": 25,
-        "code": 3
-      },
-      {
-        "time": "05:00",
-        "temp": 24,
-        "code": 81
-      },
-      {
-        "time": "06:00",
-        "temp": 24,
-        "code": 51
-      },
-      {
-        "time": "07:00",
-        "temp": 24,
-        "code": 81
-      },
-      {
-        "time": "08:00",
-        "temp": 24,
-        "code": 53
-      },
-      {
         "time": "09:00",
+        "temp": 24,
+        "code": 81
+      },
+      {
+        "time": "10:00",
         "temp": 25,
-        "code": 51
+        "code": 81
+      },
+      {
+        "time": "11:00",
+        "temp": 25,
+        "code": 82
+      },
+      {
+        "time": "12:00",
+        "temp": 25,
+        "code": 81
+      },
+      {
+        "time": "13:00",
+        "temp": 25,
+        "code": 81
+      },
+      {
+        "time": "14:00",
+        "temp": 25,
+        "code": 81
       }
     ],
     "daily": [
       {
         "day": "Kha",
-        "max": 31,
+        "max": 32,
         "min": 24,
-        "code": 81
+        "code": 80
       },
       {
         "day": "Jum",
         "max": 30,
         "min": 24,
-        "code": 81
+        "code": 95
       },
       {
         "day": "Sab",
@@ -58,15 +58,15 @@
       },
       {
         "day": "Ahd",
-        "max": 29,
+        "max": 31,
         "min": 24,
-        "code": 51
+        "code": 81
       },
       {
         "day": "Isn",
-        "max": 31,
+        "max": 32,
         "min": 24,
-        "code": 80
+        "code": 55
       }
     ]
   },
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "04:53"
+      "time": "09:05"
     },
     {
       "city": "London",
-      "time": "20:53"
+      "time": "01:05"
     },
     {
       "city": "New York",
-      "time": "15:53"
+      "time": "20:05"
     },
     {
       "city": "Tokyo",
-      "time": "05:53"
+      "time": "10:05"
     }
   ],
-  "updated_at": "2026-12-23T04:53:25.448011+08:00",
+  "updated_at": "2026-12-23T09:05:28.483948+08:00",
   "errors": {}
 }
