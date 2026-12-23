@@ -1,72 +1,72 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 51,
-    "text": "Gerimis ringan",
-    "max": 27,
+    "temp": 25,
+    "code": 2,
+    "text": "Separa berawan",
+    "max": 30,
     "min": 24,
     "hourly": [
       {
-        "time": "15:00",
-        "temp": 26,
-        "code": 80
-      },
-      {
-        "time": "16:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "17:00",
-        "temp": 27,
-        "code": 51
-      },
-      {
-        "time": "18:00",
-        "temp": 26,
-        "code": 53
-      },
-      {
-        "time": "19:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "20:00",
-        "temp": 26,
+        "time": "04:00",
+        "temp": 25,
         "code": 3
+      },
+      {
+        "time": "05:00",
+        "temp": 25,
+        "code": 2
+      },
+      {
+        "time": "06:00",
+        "temp": 24,
+        "code": 2
+      },
+      {
+        "time": "07:00",
+        "temp": 24,
+        "code": 1
+      },
+      {
+        "time": "08:00",
+        "temp": 25,
+        "code": 1
+      },
+      {
+        "time": "09:00",
+        "temp": 26,
+        "code": 1
       }
     ],
     "daily": [
       {
-        "day": "Kha",
-        "max": 32,
+        "day": "Jum",
+        "max": 31,
         "min": 24,
         "code": 80
-      },
-      {
-        "day": "Jum",
-        "max": 30,
-        "min": 24,
-        "code": 95
       },
       {
         "day": "Sab",
         "max": 30,
         "min": 24,
-        "code": 81
+        "code": 82
       },
       {
         "day": "Ahd",
         "max": 31,
         "min": 24,
-        "code": 81
+        "code": 80
       },
       {
         "day": "Isn",
-        "max": 32,
+        "max": 33,
         "min": 24,
-        "code": 55
+        "code": 95
+      },
+      {
+        "day": "Sel",
+        "max": 30,
+        "min": 24,
+        "code": 80
       }
     ]
   },
@@ -77,11 +77,11 @@
     },
     {
       "name": "Syuruk",
-      "time": "07:13"
+      "time": "07:14"
     },
     {
       "name": "Zohor",
-      "time": "13:15"
+      "time": "13:16"
     },
     {
       "name": "Asar",
@@ -106,23 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "23:05"
+      "time": "04:42"
     },
     {
       "city": "London",
-      "time": "15:05"
+      "time": "20:42"
     },
     {
       "city": "New York",
-      "time": "10:05"
+      "time": "15:42"
     },
     {
       "city": "Tokyo",
-      "time": "00:05"
+      "time": "05:42"
     }
   ],
-  "updated_at": "2026-12-23T23:05:14.026527+08:00",
-  "errors": {
-    "weather": "HTTP Error 429: Too Many Requests"
-  }
+  "updated_at": "2026-12-24T04:42:30.464142+08:00",
+  "errors": {}
 }
