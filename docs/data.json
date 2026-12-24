@@ -1,39 +1,39 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 3,
-    "text": "Berawan",
+    "temp": 28,
+    "code": 53,
+    "text": "Gerimis",
     "max": 31,
     "min": 24,
     "hourly": [
       {
-        "time": "08:00",
-        "temp": 25,
-        "code": 3
-      },
-      {
-        "time": "09:00",
-        "temp": 26,
-        "code": 3
-      },
-      {
-        "time": "10:00",
+        "time": "15:00",
         "temp": 28,
+        "code": 53
+      },
+      {
+        "time": "16:00",
+        "temp": 28,
+        "code": 80
+      },
+      {
+        "time": "17:00",
+        "temp": 27,
+        "code": 80
+      },
+      {
+        "time": "18:00",
+        "temp": 27,
+        "code": 51
+      },
+      {
+        "time": "19:00",
+        "temp": 27,
         "code": 3
       },
       {
-        "time": "11:00",
-        "temp": 30,
-        "code": 51
-      },
-      {
-        "time": "12:00",
-        "temp": 31,
-        "code": 51
-      },
-      {
-        "time": "13:00",
-        "temp": 31,
+        "time": "20:00",
+        "temp": 26,
         "code": 51
       }
     ],
@@ -106,21 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "08:54"
+      "time": "15:06"
     },
     {
       "city": "London",
-      "time": "00:54"
+      "time": "07:06"
     },
     {
       "city": "New York",
-      "time": "19:54"
+      "time": "02:06"
     },
     {
       "city": "Tokyo",
-      "time": "09:54"
+      "time": "16:06"
     }
   ],
-  "updated_at": "2026-12-24T08:54:55.413149+08:00",
+  "updated_at": "2026-12-24T15:06:10.986416+08:00",
   "errors": {}
 }
