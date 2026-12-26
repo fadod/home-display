@@ -1,49 +1,43 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 80,
-    "text": "Hujan rintik",
+    "temp": 25,
+    "code": 51,
+    "text": "Gerimis ringan",
     "max": 30,
-    "min": 24,
+    "min": 25,
     "hourly": [
-      {
-        "time": "21:00",
-        "temp": 26,
-        "code": 81
-      },
-      {
-        "time": "22:00",
-        "temp": 25,
-        "code": 80
-      },
-      {
-        "time": "23:00",
-        "temp": 25,
-        "code": 80
-      },
-      {
-        "time": "00:00",
-        "temp": 25,
-        "code": 80
-      },
-      {
-        "time": "01:00",
-        "temp": 25,
-        "code": 51
-      },
       {
         "time": "02:00",
         "temp": 25,
         "code": 51
+      },
+      {
+        "time": "03:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "04:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "05:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "06:00",
+        "temp": 25,
+        "code": 51
+      },
+      {
+        "time": "07:00",
+        "temp": 25,
+        "code": 3
       }
     ],
     "daily": [
-      {
-        "day": "Ahd",
-        "max": 30,
-        "min": 25,
-        "code": 95
-      },
       {
         "day": "Isn",
         "max": 31,
@@ -67,6 +61,12 @@
         "max": 31,
         "min": 24,
         "code": 81
+      },
+      {
+        "day": "Jum",
+        "max": 33,
+        "min": 23,
+        "code": 53
       }
     ]
   },
@@ -106,22 +106,22 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "21:38"
+      "time": "02:26"
     },
     {
       "city": "London",
-      "time": "13:38"
+      "time": "18:26"
     },
     {
       "city": "New York",
-      "time": "08:38"
+      "time": "13:26"
     },
     {
       "city": "Tokyo",
-      "time": "22:38"
+      "time": "03:26"
     }
   ],
-  "updated_at": "2026-12-26T21:38:53.042672+08:00",
+  "updated_at": "2026-12-27T02:26:22.628246+08:00",
   "errors": {
     "prayer": "HTTP Error 500: Internal Server Error"
   }
