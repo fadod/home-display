@@ -1,39 +1,39 @@
 {
   "weather": {
-    "temp": 24,
-    "code": 51,
-    "text": "Gerimis ringan",
+    "temp": 26,
+    "code": 53,
+    "text": "Gerimis",
     "max": 28,
     "min": 24,
     "hourly": [
       {
-        "time": "08:00",
-        "temp": 24,
+        "time": "14:00",
+        "temp": 26,
+        "code": 81
+      },
+      {
+        "time": "15:00",
+        "temp": 27,
         "code": 53
       },
       {
-        "time": "09:00",
-        "temp": 25,
-        "code": 51
-      },
-      {
-        "time": "10:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "11:00",
+        "time": "16:00",
         "temp": 27,
-        "code": 51
+        "code": 53
       },
       {
-        "time": "12:00",
-        "temp": 28,
-        "code": 51
+        "time": "17:00",
+        "temp": 27,
+        "code": 55
       },
       {
-        "time": "13:00",
-        "temp": 28,
+        "time": "18:00",
+        "temp": 26,
+        "code": 80
+      },
+      {
+        "time": "19:00",
+        "temp": 26,
         "code": 53
       }
     ],
@@ -106,22 +106,22 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "08:25"
+      "time": "14:29"
     },
     {
       "city": "London",
-      "time": "00:25"
+      "time": "06:29"
     },
     {
       "city": "New York",
-      "time": "19:25"
+      "time": "01:29"
     },
     {
       "city": "Tokyo",
-      "time": "09:25"
+      "time": "15:29"
     }
   ],
-  "updated_at": "2026-12-26T08:25:41.900039+08:00",
+  "updated_at": "2026-12-26T14:29:04.860528+08:00",
   "errors": {
     "prayer": "HTTP Error 500: Internal Server Error"
   }
