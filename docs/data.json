@@ -1,26 +1,11 @@
 {
   "weather": {
-    "temp": 25,
-    "code": 3,
-    "text": "Berawan",
+    "temp": 24,
+    "code": 2,
+    "text": "Separa berawan",
     "max": 31,
     "min": 24,
     "hourly": [
-      {
-        "time": "04:00",
-        "temp": 25,
-        "code": 3
-      },
-      {
-        "time": "05:00",
-        "temp": 25,
-        "code": 2
-      },
-      {
-        "time": "06:00",
-        "temp": 24,
-        "code": 3
-      },
       {
         "time": "07:00",
         "temp": 24,
@@ -35,6 +20,21 @@
         "time": "09:00",
         "temp": 26,
         "code": 2
+      },
+      {
+        "time": "10:00",
+        "temp": 28,
+        "code": 2
+      },
+      {
+        "time": "11:00",
+        "temp": 29,
+        "code": 3
+      },
+      {
+        "time": "12:00",
+        "temp": 30,
+        "code": 3
       }
     ],
     "daily": [
@@ -106,22 +106,22 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "04:03"
+      "time": "07:55"
     },
     {
       "city": "London",
-      "time": "20:03"
+      "time": "23:55"
     },
     {
       "city": "New York",
-      "time": "15:03"
+      "time": "18:55"
     },
     {
       "city": "Tokyo",
-      "time": "05:03"
+      "time": "08:55"
     }
   ],
-  "updated_at": "2026-12-28T04:03:57.281585+08:00",
+  "updated_at": "2026-12-28T07:55:15.064330+08:00",
   "errors": {
     "prayer": "HTTP Error 500: Internal Server Error"
   }
