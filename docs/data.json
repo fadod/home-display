@@ -1,40 +1,40 @@
 {
   "weather": {
-    "temp": 25,
+    "temp": 27,
     "code": 53,
     "text": "Gerimis",
-    "max": 28,
-    "min": 25,
+    "max": 27,
+    "min": 24,
     "hourly": [
       {
-        "time": "09:00",
-        "temp": 25,
-        "code": 80
+        "time": "16:00",
+        "temp": 27,
+        "code": 55
       },
       {
-        "time": "10:00",
-        "temp": 25,
+        "time": "17:00",
+        "temp": 26,
         "code": 53
       },
       {
-        "time": "11:00",
-        "temp": 27,
+        "time": "18:00",
+        "temp": 26,
         "code": 53
       },
       {
-        "time": "12:00",
-        "temp": 27,
+        "time": "19:00",
+        "temp": 26,
+        "code": 53
+      },
+      {
+        "time": "20:00",
+        "temp": 26,
+        "code": 3
+      },
+      {
+        "time": "21:00",
+        "temp": 26,
         "code": 51
-      },
-      {
-        "time": "13:00",
-        "temp": 27,
-        "code": 51
-      },
-      {
-        "time": "14:00",
-        "temp": 27,
-        "code": 53
       }
     ],
     "daily": [
@@ -47,18 +47,18 @@
       {
         "day": "Sel",
         "max": 30,
-        "min": 25,
-        "code": 82
+        "min": 24,
+        "code": 95
       },
       {
         "day": "Rab",
-        "max": 32,
+        "max": 31,
         "min": 24,
-        "code": 53
+        "code": 95
       },
       {
         "day": "Kha",
-        "max": 30,
+        "max": 31,
         "min": 24,
         "code": 80
       },
@@ -66,7 +66,7 @@
         "day": "Jum",
         "max": 33,
         "min": 24,
-        "code": 55
+        "code": 80
       }
     ]
   },
@@ -106,22 +106,22 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "09:47"
+      "time": "16:19"
     },
     {
       "city": "London",
-      "time": "01:47"
+      "time": "08:19"
     },
     {
       "city": "New York",
-      "time": "20:47"
+      "time": "03:19"
     },
     {
       "city": "Tokyo",
-      "time": "10:47"
+      "time": "17:19"
     }
   ],
-  "updated_at": "2026-12-27T09:47:37.187328+08:00",
+  "updated_at": "2026-12-27T16:19:42.050783+08:00",
   "errors": {
     "prayer": "HTTP Error 500: Internal Server Error"
   }
