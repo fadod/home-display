@@ -106,23 +106,24 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "22:18"
+      "time": "07:55"
     },
     {
       "city": "London",
-      "time": "14:18"
+      "time": "23:55"
     },
     {
       "city": "New York",
-      "time": "09:18"
+      "time": "18:55"
     },
     {
       "city": "Tokyo",
-      "time": "23:18"
+      "time": "08:55"
     }
   ],
-  "updated_at": "2026-12-28T22:18:32.968996+08:00",
+  "updated_at": "2026-12-29T07:55:11.606359+08:00",
   "errors": {
+    "weather": "HTTP Error 429: Too Many Requests",
     "prayer": "HTTP Error 500: Internal Server Error"
   }
 }
