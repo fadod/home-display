@@ -1,72 +1,72 @@
 {
   "weather": {
-    "temp": 28,
-    "code": 81,
-    "text": "Hujan rintik",
-    "max": 30,
+    "temp": 27,
+    "code": 3,
+    "text": "Berawan",
+    "max": 33,
     "min": 25,
     "hourly": [
       {
-        "time": "14:00",
-        "temp": 28,
-        "code": 81
-      },
-      {
-        "time": "15:00",
-        "temp": 30,
-        "code": 51
-      },
-      {
-        "time": "16:00",
-        "temp": 30,
+        "time": "23:00",
+        "temp": 27,
         "code": 3
       },
       {
-        "time": "17:00",
-        "temp": 30,
-        "code": 3
+        "time": "00:00",
+        "temp": 26,
+        "code": 1
       },
       {
-        "time": "18:00",
-        "temp": 29,
-        "code": 53
+        "time": "01:00",
+        "temp": 26,
+        "code": 0
       },
       {
-        "time": "19:00",
-        "temp": 28,
-        "code": 51
+        "time": "02:00",
+        "temp": 25,
+        "code": 1
+      },
+      {
+        "time": "03:00",
+        "temp": 25,
+        "code": 0
+      },
+      {
+        "time": "04:00",
+        "temp": 25,
+        "code": 0
       }
     ],
     "daily": [
       {
         "day": "Rab",
-        "max": 30,
+        "max": 31,
+        "min": 24,
+        "code": 81
+      },
+      {
+        "day": "Kha",
+        "max": 29,
         "min": 24,
         "code": 80
       },
       {
-        "day": "Kha",
-        "max": 31,
-        "min": 24,
-        "code": 95
-      },
-      {
         "day": "Jum",
         "max": 32,
-        "min": 24,
-        "code": 95
+        "min": 23,
+        "code": 81
       },
       {
         "day": "Sab",
-        "max": 34,
+        "max": 33,
         "min": 24,
-        "code": 55
+        "code": 53
       },
       {
         "day": "Ahd",
-        "max": 32,
+        "max": 34,
         "min": 24,
-        "code": 81
+        "code": 53
       }
     ]
   },
@@ -106,22 +106,22 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "14:11"
+      "time": "23:03"
     },
     {
       "city": "London",
-      "time": "06:11"
+      "time": "15:03"
     },
     {
       "city": "New York",
-      "time": "01:11"
+      "time": "10:03"
     },
     {
       "city": "Tokyo",
-      "time": "15:11"
+      "time": "00:03"
     }
   ],
-  "updated_at": "2026-12-29T14:11:09.463388+08:00",
+  "updated_at": "2026-12-29T23:03:38.179086+08:00",
   "errors": {
     "prayer": "HTTP Error 500: Internal Server Error"
   }
