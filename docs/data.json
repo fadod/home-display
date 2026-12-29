@@ -1,72 +1,72 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 51,
-    "text": "Gerimis ringan",
-    "max": 31,
-    "min": 24,
+    "temp": 28,
+    "code": 81,
+    "text": "Hujan rintik",
+    "max": 30,
+    "min": 25,
     "hourly": [
       {
-        "time": "22:00",
-        "temp": 26,
+        "time": "14:00",
+        "temp": 28,
+        "code": 81
+      },
+      {
+        "time": "15:00",
+        "temp": 30,
+        "code": 51
+      },
+      {
+        "time": "16:00",
+        "temp": 30,
+        "code": 3
+      },
+      {
+        "time": "17:00",
+        "temp": 30,
+        "code": 3
+      },
+      {
+        "time": "18:00",
+        "temp": 29,
         "code": 53
       },
       {
-        "time": "23:00",
-        "temp": 26,
+        "time": "19:00",
+        "temp": 28,
         "code": 51
-      },
-      {
-        "time": "00:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "01:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "02:00",
-        "temp": 26,
-        "code": 51
-      },
-      {
-        "time": "03:00",
-        "temp": 26,
-        "code": 3
       }
     ],
     "daily": [
       {
-        "day": "Sel",
-        "max": 32,
-        "min": 25,
-        "code": 80
-      },
-      {
         "day": "Rab",
-        "max": 31,
-        "min": 25,
-        "code": 95
+        "max": 30,
+        "min": 24,
+        "code": 80
       },
       {
         "day": "Kha",
         "max": 31,
         "min": 24,
-        "code": 81
+        "code": 95
       },
       {
         "day": "Jum",
         "max": 32,
         "min": 24,
-        "code": 80
+        "code": 95
       },
       {
         "day": "Sab",
-        "max": 30,
+        "max": 34,
         "min": 24,
-        "code": 3
+        "code": 55
+      },
+      {
+        "day": "Ahd",
+        "max": 32,
+        "min": 24,
+        "code": 81
       }
     ]
   },
@@ -106,24 +106,23 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "07:55"
+      "time": "14:11"
     },
     {
       "city": "London",
-      "time": "23:55"
+      "time": "06:11"
     },
     {
       "city": "New York",
-      "time": "18:55"
+      "time": "01:11"
     },
     {
       "city": "Tokyo",
-      "time": "08:55"
+      "time": "15:11"
     }
   ],
-  "updated_at": "2026-12-29T07:55:11.606359+08:00",
+  "updated_at": "2026-12-29T14:11:09.463388+08:00",
   "errors": {
-    "weather": "HTTP Error 429: Too Many Requests",
     "prayer": "HTTP Error 500: Internal Server Error"
   }
 }
