@@ -1,60 +1,54 @@
 {
   "weather": {
-    "temp": 28,
+    "temp": 26,
     "code": 51,
     "text": "Gerimis ringan",
-    "max": 31,
-    "min": 25,
+    "max": 30,
+    "min": 24,
     "hourly": [
       {
-        "time": "17:00",
-        "temp": 29,
-        "code": 53
-      },
-      {
-        "time": "18:00",
-        "temp": 28,
+        "time": "01:00",
+        "temp": 26,
         "code": 51
       },
       {
-        "time": "19:00",
-        "temp": 27,
+        "time": "02:00",
+        "temp": 25,
         "code": 51
       },
       {
-        "time": "20:00",
-        "temp": 26,
-        "code": 53
+        "time": "03:00",
+        "temp": 25,
+        "code": 51
       },
       {
-        "time": "21:00",
-        "temp": 26,
-        "code": 53
+        "time": "04:00",
+        "temp": 24,
+        "code": 51
       },
       {
-        "time": "22:00",
-        "temp": 26,
+        "time": "05:00",
+        "temp": 24,
+        "code": 51
+      },
+      {
+        "time": "06:00",
+        "temp": 24,
         "code": 51
       }
     ],
     "daily": [
       {
-        "day": "Kha",
-        "max": 30,
+        "day": "Jum",
+        "max": 32,
         "min": 24,
         "code": 95
       },
       {
-        "day": "Jum",
-        "max": 32,
-        "min": 24,
-        "code": 81
-      },
-      {
         "day": "Sab",
-        "max": 34,
+        "max": 33,
         "min": 24,
-        "code": 51
+        "code": 53
       },
       {
         "day": "Ahd",
@@ -64,9 +58,15 @@
       },
       {
         "day": "Isn",
-        "max": 33,
+        "max": 32,
         "min": 24,
-        "code": 55
+        "code": 95
+      },
+      {
+        "day": "Sel",
+        "max": 30,
+        "min": 24,
+        "code": 53
       }
     ]
   },
@@ -97,7 +97,7 @@
     }
   ],
   "fuel": {
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "ron95": 0.0,
     "ron97": 0.0,
     "diesel": 0.0
@@ -106,22 +106,22 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "17:48"
+      "time": "01:28"
     },
     {
       "city": "London",
-      "time": "09:48"
+      "time": "17:28"
     },
     {
       "city": "New York",
-      "time": "04:48"
+      "time": "12:28"
     },
     {
       "city": "Tokyo",
-      "time": "18:48"
+      "time": "02:28"
     }
   ],
-  "updated_at": "2026-12-30T17:48:00.505083+08:00",
+  "updated_at": "2026-12-31T01:28:49.900298+08:00",
   "errors": {
     "prayer": "HTTP Error 500: Internal Server Error"
   }
