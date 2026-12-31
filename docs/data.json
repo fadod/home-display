@@ -73,27 +73,27 @@
   "prayer": [
     {
       "name": "Subuh",
-      "time": "06:02"
+      "time": "06:04"
     },
     {
       "name": "Syuruk",
-      "time": "07:14"
+      "time": "07:18"
     },
     {
       "name": "Zohor",
-      "time": "13:16"
+      "time": "13:19"
     },
     {
       "name": "Asar",
-      "time": "16:39"
+      "time": "16:42"
     },
     {
       "name": "Maghrib",
-      "time": "19:13"
+      "time": "19:16"
     },
     {
       "name": "Isyak",
-      "time": "20:28"
+      "time": "20:31"
     }
   ],
   "fuel": {
@@ -106,23 +106,23 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "19:28"
+      "time": "02:57"
     },
     {
       "city": "London",
-      "time": "11:28"
+      "time": "18:57"
     },
     {
       "city": "New York",
-      "time": "06:28"
+      "time": "13:57"
     },
     {
       "city": "Tokyo",
-      "time": "20:28"
+      "time": "03:57"
     }
   ],
-  "updated_at": "2026-12-31T19:28:51.798273+08:00",
+  "updated_at": "2027-01-01T02:57:52.838902+08:00",
   "errors": {
-    "prayer": "HTTP Error 500: Internal Server Error"
+    "weather": "HTTP Error 429: Too Many Requests"
   }
 }
