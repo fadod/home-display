@@ -1,60 +1,54 @@
 {
   "weather": {
-    "temp": 27,
-    "code": 3,
-    "text": "Berawan",
-    "max": 32,
-    "min": 25,
+    "temp": 25,
+    "code": 2,
+    "text": "Separa berawan",
+    "max": 34,
+    "min": 24,
     "hourly": [
       {
-        "time": "23:00",
-        "temp": 27,
-        "code": 3
-      },
-      {
-        "time": "00:00",
-        "temp": 27,
-        "code": 3
-      },
-      {
-        "time": "01:00",
-        "temp": 27,
-        "code": 1
-      },
-      {
-        "time": "02:00",
-        "temp": 26,
+        "time": "05:00",
+        "temp": 25,
         "code": 0
       },
       {
-        "time": "03:00",
-        "temp": 26,
-        "code": 1
+        "time": "06:00",
+        "temp": 24,
+        "code": 2
       },
       {
-        "time": "04:00",
-        "temp": 26,
-        "code": 1
+        "time": "07:00",
+        "temp": 24,
+        "code": 3
+      },
+      {
+        "time": "08:00",
+        "temp": 25,
+        "code": 2
+      },
+      {
+        "time": "09:00",
+        "temp": 27,
+        "code": 3
+      },
+      {
+        "time": "10:00",
+        "temp": 29,
+        "code": 2
       }
     ],
     "daily": [
       {
-        "day": "Sab",
-        "max": 34,
-        "min": 24,
-        "code": 80
-      },
-      {
         "day": "Ahd",
-        "max": 33,
+        "max": 32,
         "min": 25,
-        "code": 80
+        "code": 81
       },
       {
         "day": "Isn",
-        "max": 32,
+        "max": 30,
         "min": 24,
-        "code": 80
+        "code": 95
       },
       {
         "day": "Sel",
@@ -66,14 +60,20 @@
         "day": "Rab",
         "max": 31,
         "min": 24,
-        "code": 95
+        "code": 81
+      },
+      {
+        "day": "Kha",
+        "max": 32,
+        "min": 24,
+        "code": 53
       }
     ]
   },
   "prayer": [
     {
       "name": "Subuh",
-      "time": "06:04"
+      "time": "06:05"
     },
     {
       "name": "Syuruk",
@@ -81,19 +81,19 @@
     },
     {
       "name": "Zohor",
-      "time": "13:19"
+      "time": "13:20"
     },
     {
       "name": "Asar",
-      "time": "16:42"
+      "time": "16:43"
     },
     {
       "name": "Maghrib",
-      "time": "19:16"
+      "time": "19:17"
     },
     {
       "name": "Isyak",
-      "time": "20:31"
+      "time": "20:32"
     }
   ],
   "fuel": {
@@ -106,23 +106,21 @@
   "world": [
     {
       "city": "Kuala Lumpur",
-      "time": "23:51"
+      "time": "05:59"
     },
     {
       "city": "London",
-      "time": "15:51"
+      "time": "21:59"
     },
     {
       "city": "New York",
-      "time": "10:51"
+      "time": "16:59"
     },
     {
       "city": "Tokyo",
-      "time": "00:51"
+      "time": "06:59"
     }
   ],
-  "updated_at": "2027-01-01T23:51:19.735178+08:00",
-  "errors": {
-    "fuel": "The read operation timed out"
-  }
+  "updated_at": "2027-01-02T05:59:06.934395+08:00",
+  "errors": {}
 }
